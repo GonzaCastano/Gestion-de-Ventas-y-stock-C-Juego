@@ -1,0 +1,147 @@
+# depslib dependency file v1.0
+1719338942 source:c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\main.cpp
+	<iostream>
+	<cstring>
+	<ctime>
+	"rlutil.h"
+	"prototipo.h"
+	"fecha.h"
+	"Producto.h"
+	"Empleado.h"
+	"cabeceraVenta.h"
+	"DetallesVenta.h"
+	"ArchivoProducto.h"
+	"ArchivoEmpleado.h"
+	"ArchivoCabeceraVenta.h"
+	"ArchivoDetalleVenta.h"
+	"FuncioneEmpleados.h"
+	"funcionesVenta.h"
+	"FuncionesProducto.h"
+
+1718160027 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\catalogo.h
+
+1718286348 source:d:\indumentaria fg\main.cpp
+	<iostream>
+	<cstring>
+	<ctime>
+	"Producto.h"
+	"Empleado.h"
+	"cabeceraVenta.h"
+	"ArchivoProducto.h"
+	"ArchivoEmpleado.h"
+	"FuncionesProducto.h"
+	"ArchivoCabeceraVenta.h"
+
+1718278918 d:\indumentaria fg\producto.h
+
+1718283796 d:\indumentaria fg\archivoproducto.h
+
+1718279984 d:\indumentaria fg\funcionesproducto.h
+
+1718285796 d:\indumentaria fg\empleado.h
+
+1718286030 d:\indumentaria fg\archivoempleado.h
+
+1718286170 d:\indumentaria fg\cabeceraventa.h
+
+1718286974 d:\indumentaria fg\archivocabeceraventa.h
+
+1720032539 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\producto.h
+
+1719874899 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\empleado.h
+
+1719879048 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\cabeceraventa.h
+
+1718283796 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\archivoproducto.h
+
+1719031672 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\archivoempleado.h
+
+1719452532 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\funcionesproducto.h
+
+1719039537 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\archivocabeceraventa.h
+
+1720032246 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\detallesventa.h
+
+1719040089 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\archivodetalleventa.h
+
+1720032291 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\prototipo.h
+
+1719338653 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\fecha.h
+
+1719877001 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\funcioneempleados.h
+
+1720033569 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\funcionesventa.h
+
+1719338254 c:\users\gonza\onedrive\documentos\codeblocks\tp 2 lab\indumentaria fg\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1720099974 source:e:\indumentaria fg\main.cpp
+	<iostream>
+	<cstring>
+	<ctime>
+	"rlutil.h"
+	"prototipo.h"
+	"fecha.h"
+	"Producto.h"
+	"Empleado.h"
+	"cabeceraVenta.h"
+	"DetallesVenta.h"
+	"ArchivoProducto.h"
+	"ArchivoEmpleado.h"
+	"ArchivoCabeceraVenta.h"
+	"ArchivoDetalleVenta.h"
+	"FuncioneEmpleados.h"
+	"funcionesVenta.h"
+	"FuncionesProducto.h"
+
+1719338256 e:\indumentaria fg\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1720032292 e:\indumentaria fg\prototipo.h
+
+1719338654 e:\indumentaria fg\fecha.h
+
+1720097874 e:\indumentaria fg\producto.h
+
+1719874900 e:\indumentaria fg\empleado.h
+
+1719879050 e:\indumentaria fg\cabeceraventa.h
+
+1720100338 e:\indumentaria fg\detallesventa.h
+
+1718283796 e:\indumentaria fg\archivoproducto.h
+
+1719031674 e:\indumentaria fg\archivoempleado.h
+
+1719039538 e:\indumentaria fg\archivocabeceraventa.h
+
+1719040090 e:\indumentaria fg\archivodetalleventa.h
+
+1719877002 e:\indumentaria fg\funcioneempleados.h
+
+1720099974 e:\indumentaria fg\funcionesventa.h
+
+1720098204 e:\indumentaria fg\funcionesproducto.h
+
